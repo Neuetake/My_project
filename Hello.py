@@ -1,1 +1,1 @@
-print("ブランチが切り替わりました")
+print("change_messageブランチです")
