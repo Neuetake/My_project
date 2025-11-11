@@ -1,1 +1,1 @@
-print("Hello, World!")
+print("ブランチが切り替わりました")
